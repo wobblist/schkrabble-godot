@@ -1,0 +1,20 @@
+[gd_resource type="Theme" format=3 uid="uid://hc56wcbvdpfw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qohqt"]
+bg_color = Color(0.5255343, 0.25910872, 0.1482631, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+expand_margin_left = 15.0
+expand_margin_top = 15.0
+expand_margin_right = 15.0
+expand_margin_bottom = 15.0
+shadow_color = Color(0, 0, 0, 0.3019608)
+shadow_size = 4
+shadow_offset = Vector2(2.185, 0)
+
+[resource]
+default_font_size = 25
+BoxContainer/constants/separation = 12
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_qohqt")

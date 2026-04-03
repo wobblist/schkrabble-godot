@@ -1,0 +1,619 @@
+[gd_scene format=3 uid="uid://bsrufips8776l"]
+
+[ext_resource type="Script" uid="uid://bx5mcvaxb4yvl" path="res://gameBoard.gd" id="1_i37i2"]
+[ext_resource type="Theme" uid="uid://djciw00kfh3rf" path="res://gridthemes/emptyTheme.tres" id="2_17g6i"]
+[ext_resource type="Resource" uid="uid://dea8ip0cyfhqp" path="res://bonusSquares/startTile.tres" id="2_30eli"]
+[ext_resource type="Script" uid="uid://by4fv32jdy71r" path="res://board_settings_resource.gd" id="3_qxawf"]
+[ext_resource type="Resource" uid="uid://ca5l64ql3jn7o" path="res://boardSettings/fastScrabble.tres" id="4_rs5it"]
+[ext_resource type="Resource" uid="uid://lhlsaxbu8yf2" path="res://boardSettings/empty9x9.tres" id="5_qxawf"]
+[ext_resource type="Resource" uid="uid://rp37bbqxj0dx" path="res://boardSettings/fiendish.tres" id="6_rs5it"]
+
+[node name="gameBoard" type="HBoxContainer" unique_id=875366449]
+size_flags_horizontal = 6
+size_flags_vertical = 4
+script = ExtResource("1_i37i2")
+startSquareBonusResource = ExtResource("2_30eli")
+boardTypes = Array[ExtResource("3_qxawf")]([ExtResource("4_rs5it"), ExtResource("5_qxawf"), ExtResource("6_rs5it")])
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1491802868]
+process_mode = 4
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=93582662]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=23917997]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=895869562]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button4" type="Button" parent="VBoxContainer" unique_id=865599732]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button5" type="Button" parent="VBoxContainer" unique_id=1337034748]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button6" type="Button" parent="VBoxContainer" unique_id=606979400]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button7" type="Button" parent="VBoxContainer" unique_id=164294739]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button8" type="Button" parent="VBoxContainer" unique_id=656106805]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button9" type="Button" parent="VBoxContainer" unique_id=19919613]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="." unique_id=1986007510]
+process_mode = 4
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer2" unique_id=741183850]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button2" type="Button" parent="VBoxContainer2" unique_id=1808768060]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button3" type="Button" parent="VBoxContainer2" unique_id=943234828]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button4" type="Button" parent="VBoxContainer2" unique_id=1429373644]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button5" type="Button" parent="VBoxContainer2" unique_id=402509114]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button6" type="Button" parent="VBoxContainer2" unique_id=312861517]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button7" type="Button" parent="VBoxContainer2" unique_id=933321124]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button8" type="Button" parent="VBoxContainer2" unique_id=1231956559]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button9" type="Button" parent="VBoxContainer2" unique_id=742603164]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="." unique_id=825299474]
+process_mode = 4
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer3" unique_id=1610782681]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button2" type="Button" parent="VBoxContainer3" unique_id=779306107]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button3" type="Button" parent="VBoxContainer3" unique_id=1108404661]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button4" type="Button" parent="VBoxContainer3" unique_id=1403223070]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button5" type="Button" parent="VBoxContainer3" unique_id=1618237056]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button6" type="Button" parent="VBoxContainer3" unique_id=1292921332]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button7" type="Button" parent="VBoxContainer3" unique_id=967108900]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button8" type="Button" parent="VBoxContainer3" unique_id=1399287615]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button9" type="Button" parent="VBoxContainer3" unique_id=83287882]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="." unique_id=1991375872]
+process_mode = 4
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer4" unique_id=1126090057]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button2" type="Button" parent="VBoxContainer4" unique_id=593746764]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button3" type="Button" parent="VBoxContainer4" unique_id=1479739243]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button4" type="Button" parent="VBoxContainer4" unique_id=1905652570]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button5" type="Button" parent="VBoxContainer4" unique_id=1704164846]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button6" type="Button" parent="VBoxContainer4" unique_id=14431329]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button7" type="Button" parent="VBoxContainer4" unique_id=1953554529]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button8" type="Button" parent="VBoxContainer4" unique_id=89803393]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button9" type="Button" parent="VBoxContainer4" unique_id=129881636]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="." unique_id=421741386]
+process_mode = 4
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer5" unique_id=1879861907]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button2" type="Button" parent="VBoxContainer5" unique_id=758491114]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button3" type="Button" parent="VBoxContainer5" unique_id=1273874586]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button4" type="Button" parent="VBoxContainer5" unique_id=1609693768]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button5" type="Button" parent="VBoxContainer5" unique_id=1695239960]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button6" type="Button" parent="VBoxContainer5" unique_id=367276142]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button7" type="Button" parent="VBoxContainer5" unique_id=1165633936]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button8" type="Button" parent="VBoxContainer5" unique_id=1540426325]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button9" type="Button" parent="VBoxContainer5" unique_id=584986560]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="VBoxContainer6" type="VBoxContainer" parent="." unique_id=2052151326]
+process_mode = 4
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer6" unique_id=320330301]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button2" type="Button" parent="VBoxContainer6" unique_id=1529756356]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button3" type="Button" parent="VBoxContainer6" unique_id=547706444]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button4" type="Button" parent="VBoxContainer6" unique_id=1441372466]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button5" type="Button" parent="VBoxContainer6" unique_id=1800942120]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button6" type="Button" parent="VBoxContainer6" unique_id=1470732614]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button7" type="Button" parent="VBoxContainer6" unique_id=535704061]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button8" type="Button" parent="VBoxContainer6" unique_id=1152716705]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button9" type="Button" parent="VBoxContainer6" unique_id=465880918]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="VBoxContainer7" type="VBoxContainer" parent="." unique_id=109119672]
+process_mode = 4
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer7" unique_id=1355196439]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button2" type="Button" parent="VBoxContainer7" unique_id=1220837503]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button3" type="Button" parent="VBoxContainer7" unique_id=1809247899]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button4" type="Button" parent="VBoxContainer7" unique_id=1030849838]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button5" type="Button" parent="VBoxContainer7" unique_id=2010860109]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button6" type="Button" parent="VBoxContainer7" unique_id=1585391028]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button7" type="Button" parent="VBoxContainer7" unique_id=1331220205]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button8" type="Button" parent="VBoxContainer7" unique_id=638674902]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button9" type="Button" parent="VBoxContainer7" unique_id=1506709705]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="VBoxContainer8" type="VBoxContainer" parent="." unique_id=873596801]
+process_mode = 4
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer8" unique_id=11954127]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button2" type="Button" parent="VBoxContainer8" unique_id=782975900]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button3" type="Button" parent="VBoxContainer8" unique_id=391090141]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button4" type="Button" parent="VBoxContainer8" unique_id=800333109]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button5" type="Button" parent="VBoxContainer8" unique_id=64916965]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button6" type="Button" parent="VBoxContainer8" unique_id=1989022751]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button7" type="Button" parent="VBoxContainer8" unique_id=1664120003]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button8" type="Button" parent="VBoxContainer8" unique_id=2058669464]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button9" type="Button" parent="VBoxContainer8" unique_id=584535183]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="VBoxContainer9" type="VBoxContainer" parent="." unique_id=2041430952]
+process_mode = 4
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer9" unique_id=1099922669]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button2" type="Button" parent="VBoxContainer9" unique_id=174384881]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button3" type="Button" parent="VBoxContainer9" unique_id=501572952]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button4" type="Button" parent="VBoxContainer9" unique_id=213716899]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button5" type="Button" parent="VBoxContainer9" unique_id=627090933]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button6" type="Button" parent="VBoxContainer9" unique_id=1338943376]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button7" type="Button" parent="VBoxContainer9" unique_id=94937746]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button8" type="Button" parent="VBoxContainer9" unique_id=1594875775]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true
+
+[node name="Button9" type="Button" parent="VBoxContainer9" unique_id=574372464]
+process_mode = 4
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme = ExtResource("2_17g6i")
+disabled = true

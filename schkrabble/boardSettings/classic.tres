@@ -1,0 +1,178 @@
+[gd_resource type="Resource" script_class="board_settings" format=3 uid="uid://cg23nuv5m3lnq"]
+
+[ext_resource type="Script" uid="uid://b2ubyja0sm8ut" path="res://bonus_type_resource.gd" id="1_luypp"]
+[ext_resource type="Script" uid="uid://by4fv32jdy71r" path="res://board_settings_resource.gd" id="2_pguce"]
+
+[sub_resource type="Resource" id="Resource_luypp"]
+script = ExtResource("1_luypp")
+name = "Start Tile"
+digraph = "ST"
+color = Color(0.9764706, 0.7176471, 0.76862746, 1)
+log_note = "Start 2W"
+type = 2
+multiplier = 2
+fixed_available = true
+location = Vector2i(7, 7)
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_pguce"]
+script = ExtResource("1_luypp")
+name = "Triple Word"
+digraph = "3W"
+color = Color(0.9490196, 0.16078432, 0.22745098, 1)
+type = 2
+multiplier = 3
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_43ydq"]
+script = ExtResource("1_luypp")
+name = "Double Letter"
+digraph = "2L"
+color = Color(0.54901963, 0.81960785, 0.9137255, 1)
+multiplier = 2
+location = Vector2i(3, 0)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_2qqxp"]
+script = ExtResource("1_luypp")
+name = "Triple Word"
+digraph = "3W"
+color = Color(0.9490196, 0.16078432, 0.22745098, 1)
+type = 2
+multiplier = 3
+location = Vector2i(7, 0)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_nf0ky"]
+script = ExtResource("1_luypp")
+name = "Double Word"
+digraph = "2W"
+color = Color(0.98039216, 0.7411765, 0.77254903, 1)
+type = 2
+multiplier = 2
+location = Vector2i(1, 1)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_a8sgb"]
+script = ExtResource("1_luypp")
+name = "Triple Letter"
+digraph = "3L"
+color = Color(0.023529412, 0.57254905, 0.8117647, 1)
+multiplier = 3
+location = Vector2i(5, 1)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_8mvs1"]
+script = ExtResource("1_luypp")
+name = "Double Word"
+digraph = "2W"
+color = Color(0.98039216, 0.7411765, 0.77254903, 1)
+type = 2
+multiplier = 2
+location = Vector2i(2, 2)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_pw22n"]
+script = ExtResource("1_luypp")
+name = "Double Letter"
+digraph = "2L"
+color = Color(0.54901963, 0.81960785, 0.9137255, 1)
+multiplier = 2
+location = Vector2i(6, 2)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_noelg"]
+script = ExtResource("1_luypp")
+name = "Double Letter"
+digraph = "2L"
+color = Color(0.54901963, 0.81960785, 0.9137255, 1)
+multiplier = 2
+location = Vector2i(0, 3)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_gl7tr"]
+script = ExtResource("1_luypp")
+name = "Double Word"
+digraph = "2W"
+color = Color(0.98039216, 0.7411765, 0.77254903, 1)
+type = 2
+multiplier = 2
+location = Vector2i(3, 3)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_yr2xl"]
+script = ExtResource("1_luypp")
+name = "Double Letter"
+digraph = "2L"
+color = Color(0.54901963, 0.81960785, 0.9137255, 1)
+multiplier = 2
+location = Vector2i(7, 3)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_sdqus"]
+script = ExtResource("1_luypp")
+name = "Double Word"
+digraph = "2W"
+color = Color(0.98039216, 0.7411765, 0.77254903, 1)
+type = 2
+multiplier = 2
+location = Vector2i(4, 4)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_qkurw"]
+script = ExtResource("1_luypp")
+name = "Triple Letter"
+digraph = "3L"
+color = Color(0.023529412, 0.57254905, 0.8117647, 1)
+multiplier = 3
+location = Vector2i(1, 5)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_hejkh"]
+script = ExtResource("1_luypp")
+name = "Triple Letter"
+digraph = "3L"
+color = Color(0.023529412, 0.57254905, 0.8117647, 1)
+multiplier = 3
+location = Vector2i(5, 5)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_jjnfn"]
+script = ExtResource("1_luypp")
+name = "Double Letter"
+digraph = "2L"
+color = Color(0.54901963, 0.81960785, 0.9137255, 1)
+multiplier = 2
+location = Vector2i(2, 6)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_p1wnp"]
+script = ExtResource("1_luypp")
+name = "Double Letter"
+digraph = "2L"
+color = Color(0.54901963, 0.81960785, 0.9137255, 1)
+multiplier = 2
+location = Vector2i(6, 6)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[resource]
+script = ExtResource("2_pguce")
+name = "Classic 15x15"
+boardShape = Vector2i(15, 15)
+bonusSquares = Array[ExtResource("1_luypp")]([SubResource("Resource_luypp"), SubResource("Resource_pguce"), SubResource("Resource_43ydq"), SubResource("Resource_2qqxp"), SubResource("Resource_nf0ky"), SubResource("Resource_a8sgb"), SubResource("Resource_8mvs1"), SubResource("Resource_pw22n"), SubResource("Resource_noelg"), SubResource("Resource_gl7tr"), SubResource("Resource_yr2xl"), SubResource("Resource_sdqus"), SubResource("Resource_qkurw"), SubResource("Resource_hejkh"), SubResource("Resource_jjnfn"), SubResource("Resource_p1wnp")])
+metadata/_custom_type_script = "uid://by4fv32jdy71r"

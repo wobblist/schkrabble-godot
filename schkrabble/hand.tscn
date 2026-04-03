@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://b8f6v8cr2fq7d"]
+
+[ext_resource type="Script" uid="uid://dklktd741p3ji" path="res://hand.gd" id="1_e75s6"]
+[ext_resource type="Theme" uid="uid://b1e5ip8qx7r1p" path="res://gridthemes/tileTheme.tres" id="2_wymn8"]
+[ext_resource type="Script" uid="uid://brjsqjsicjnub" path="res://handTile.gd" id="3_3q536"]
+
+[node name="hand" type="HBoxContainer" unique_id=1242581386]
+size_flags_horizontal = 6
+size_flags_vertical = 6
+script = ExtResource("1_e75s6")
+
+[node name="Button" type="Button" parent="." unique_id=288028758]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_wymn8")
+toggle_mode = true
+script = ExtResource("3_3q536")
+
+[node name="Button2" type="Button" parent="." unique_id=1277619313]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_wymn8")
+toggle_mode = true
+script = ExtResource("3_3q536")
+
+[node name="Button3" type="Button" parent="." unique_id=1216383812]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_wymn8")
+toggle_mode = true
+script = ExtResource("3_3q536")
+
+[node name="Button4" type="Button" parent="." unique_id=1824323703]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_wymn8")
+toggle_mode = true
+script = ExtResource("3_3q536")
+
+[node name="Button5" type="Button" parent="." unique_id=1955237616]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_wymn8")
+toggle_mode = true
+script = ExtResource("3_3q536")
+
+[node name="Button6" type="Button" parent="." unique_id=1957974647]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_wymn8")
+toggle_mode = true
+script = ExtResource("3_3q536")
+
+[node name="Button7" type="Button" parent="." unique_id=1498475313]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_wymn8")
+toggle_mode = true
+script = ExtResource("3_3q536")

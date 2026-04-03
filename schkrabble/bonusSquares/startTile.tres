@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="bonus_square" format=3 uid="uid://dea8ip0cyfhqp"]
+
+[ext_resource type="Script" uid="uid://b2ubyja0sm8ut" path="res://bonus_type_resource.gd" id="1_wulx2"]
+
+[resource]
+script = ExtResource("1_wulx2")
+name = "Start Tile"
+digraph = "ST"
+color = Color(0.9764706, 0.7176471, 0.76862746, 1)
+log_note = "Start 2W"
+type = 2
+multiplier = 2
+fixed_available = true
+location = Vector2i(7, 7)
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"

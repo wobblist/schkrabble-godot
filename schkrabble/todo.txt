@@ -1,0 +1,36 @@
+TODO
+
+BUGS
+	word indicator is broken if check words live is off
+
+MECHANICS
+	implement passing turn (submitting with no tiles placed for a score of zero)
+	implement end of the game
+	✅implement bonus squares with a custom resource
+	implement pass-and-play blocker
+
+CHEATS
+	edit hand
+
+SCORING
+	✅track players' score
+	✅score main word
+	✅score cross words
+	✅score bonus squares
+		✅bonus squares score only on one turn
+		✅bonus squares score for both words on intersections
+		✅	no need to differentiate if two words in the same turn use a bonus
+		✅multiple word bonuses in a word compound (double double, triple triple)
+			no need to exclude repeated bonuses or define primacy
+			multiplication is commutitive
+
+LOGGING
+	✅log words played
+	✅log points scored per word
+
+UI
+	✅keep log on screen
+	✅keeep each player's score on screen
+	✅allow placing tiles in nonadjacent onaxis cells
+	option to require only valid words
+	make the reset button work

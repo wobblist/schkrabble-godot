@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="board_settings" format=3 uid="uid://lhlsaxbu8yf2"]
+
+[ext_resource type="Script" uid="uid://b2ubyja0sm8ut" path="res://bonus_type_resource.gd" id="1_xflru"]
+[ext_resource type="Script" uid="uid://by4fv32jdy71r" path="res://board_settings_resource.gd" id="2_y5gh1"]
+
+[resource]
+script = ExtResource("2_y5gh1")
+name = "Empty 9x9"
+boardShape = Vector2i(9, 9)
+metadata/_custom_type_script = "uid://by4fv32jdy71r"

@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b0u4s3j0ro3jj"]
+
+[ext_resource type="Script" uid="uid://qm188mqiyuyt" path="res://scoreboard_entry.gd" id="1_hae7c"]
+
+[sub_resource type="Theme" id="Theme_hae7c"]
+default_font_size = 20
+
+[sub_resource type="Theme" id="Theme_25ieg"]
+default_font_size = 20
+
+[node name="scoreboardEntry" type="VBoxContainer" unique_id=1370009717]
+size_flags_horizontal = 6
+script = ExtResource("1_hae7c")
+
+[node name="NameLabel" type="Label" parent="." unique_id=977882284]
+layout_mode = 2
+theme = SubResource("Theme_hae7c")
+text = "Player 1"
+horizontal_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1788228707]
+layout_mode = 2
+theme = SubResource("Theme_25ieg")
+text = "0"
+horizontal_alignment = 1

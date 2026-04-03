@@ -1,0 +1,404 @@
+[gd_scene format=3 uid="uid://bcg8bdt78wqbn"]
+
+[ext_resource type="PackedScene" uid="uid://bsrufips8776l" path="res://game_board.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://b8f6v8cr2fq7d" path="res://hand.tscn" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://by4fv32jdy71r" path="res://board_settings_resource.gd" id="2_dg77c"]
+[ext_resource type="LabelSettings" uid="uid://ddonmkguw3gai" path="res://UI header Settings.tres" id="3_7mycd"]
+[ext_resource type="Theme" uid="uid://hc56wcbvdpfw" path="res://gridthemes/menuPanelTheme.tres" id="3_h2yge"]
+[ext_resource type="Resource" uid="uid://ca5l64ql3jn7o" path="res://boardSettings/fastScrabble.tres" id="3_ycdy4"]
+[ext_resource type="Theme" uid="uid://dkpqkapfnld65" path="res://log panel theme.tres" id="4_272bh"]
+[ext_resource type="Resource" uid="uid://lhlsaxbu8yf2" path="res://boardSettings/empty9x9.tres" id="4_w48qg"]
+[ext_resource type="LabelSettings" uid="uid://cdjw17kj1chxr" path="res://running text settings.tres" id="5_5vw27"]
+[ext_resource type="Resource" uid="uid://rp37bbqxj0dx" path="res://boardSettings/fiendish.tres" id="5_vivmo"]
+[ext_resource type="Resource" uid="uid://cg23nuv5m3lnq" path="res://boardSettings/classic.tres" id="6_2cqfq"]
+[ext_resource type="Script" uid="uid://bmgamfbowr6x1" path="res://log_label.gd" id="6_272bh"]
+
+[sub_resource type="Theme" id="Theme_0xm2m"]
+default_font_size = 24
+
+[sub_resource type="Theme" id="Theme_h2yge"]
+default_font_size = 30
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_h2yge"]
+color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+thickness = 2
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_1bvp3"]
+color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+thickness = 0
+vertical = true
+
+[sub_resource type="Theme" id="Theme_lquwl"]
+HSeparator/styles/separator = SubResource("StyleBoxLine_h2yge")
+VSeparator/styles/separator = SubResource("StyleBoxLine_1bvp3")
+
+[sub_resource type="Theme" id="Theme_1bvp3"]
+default_font_size = 21
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_7mycd"]
+color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+thickness = 2
+
+[sub_resource type="Theme" id="Theme_272bh"]
+HSeparator/styles/separator = SubResource("StyleBoxLine_7mycd")
+VSeparator/styles/separator = SubResource("StyleBoxLine_7mycd")
+
+[node name="main" type="Control" unique_id=2049501433]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1786332678]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 100.0
+offset_top = 100.0
+offset_right = -100.0
+offset_bottom = -100.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=833715019]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.5
+
+[node name="gameBoard" parent="HBoxContainer/VBoxContainer" unique_id=875366449 instance=ExtResource("1_ig7tw")]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.0
+boardTypes = Array[ExtResource("2_dg77c")]([ExtResource("3_ycdy4"), ExtResource("4_w48qg"), ExtResource("5_vivmo"), ExtResource("6_2cqfq")])
+
+[node name="Info" type="HBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=247190444]
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="PlayerIndicator" type="VBoxContainer" parent="HBoxContainer/VBoxContainer/Info" unique_id=1863512636]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer/Info/PlayerIndicator" unique_id=853692589]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = SubResource("Theme_0xm2m")
+text = "Player"
+horizontal_alignment = 1
+
+[node name="PlayerLabel" type="Label" parent="HBoxContainer/VBoxContainer/Info/PlayerIndicator" unique_id=652973469]
+layout_mode = 2
+theme = SubResource("Theme_0xm2m")
+horizontal_alignment = 1
+
+[node name="Turncounter" type="VBoxContainer" parent="HBoxContainer/VBoxContainer/Info" unique_id=2008940797]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer/Info/Turncounter" unique_id=639959596]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = SubResource("Theme_0xm2m")
+text = "Turn"
+horizontal_alignment = 1
+
+[node name="TurnLabel" type="Label" parent="HBoxContainer/VBoxContainer/Info/Turncounter" unique_id=575950857]
+layout_mode = 2
+theme = SubResource("Theme_0xm2m")
+horizontal_alignment = 1
+
+[node name="WordScoreIndicator" type="VBoxContainer" parent="HBoxContainer/VBoxContainer/Info" unique_id=1214265647]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer/Info/WordScoreIndicator" unique_id=714871646]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = SubResource("Theme_0xm2m")
+text = "Word"
+horizontal_alignment = 1
+
+[node name="NumberLabel" type="Label" parent="HBoxContainer/VBoxContainer/Info/WordScoreIndicator" unique_id=1078334054]
+layout_mode = 2
+theme = SubResource("Theme_0xm2m")
+text = "0"
+horizontal_alignment = 1
+
+[node name="TotalIndicator" type="VBoxContainer" parent="HBoxContainer/VBoxContainer/Info" unique_id=1869323452]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer/Info/TotalIndicator" unique_id=1021242095]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = SubResource("Theme_0xm2m")
+text = "Total"
+horizontal_alignment = 1
+
+[node name="NumberLabel" type="Label" parent="HBoxContainer/VBoxContainer/Info/TotalIndicator" unique_id=1289997541]
+layout_mode = 2
+theme = SubResource("Theme_0xm2m")
+text = "0"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/VBoxContainer/Info" unique_id=48786306]
+layout_mode = 2
+
+[node name="MainWordLabel" type="RichTextLabel" parent="HBoxContainer/VBoxContainer" unique_id=1943847782]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+theme = SubResource("Theme_h2yge")
+bbcode_enabled = true
+fit_content = true
+horizontal_alignment = 1
+
+[node name="hands" type="HBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=884675052]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="hand" parent="HBoxContainer/VBoxContainer/hands" unique_id=1242581386 instance=ExtResource("2_0xm2m")]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=1504101070]
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Shuffle button" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer" unique_id=639453895]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 28
+text = "Shuffle Hand"
+
+[node name="clear button" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1275066728]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 28
+text = "Reset Turn"
+
+[node name="Submit button" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer" unique_id=2094458212]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 28
+disabled = true
+text = "Submit"
+
+[node name="VSeparator" type="VSeparator" parent="HBoxContainer" unique_id=493621511]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = SubResource("Theme_lquwl")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer" unique_id=785203941]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HBoxContainer/VBoxContainer2" unique_id=1092222997]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Panel" type="PanelContainer" parent="HBoxContainer/VBoxContainer2/ScrollContainer" unique_id=1073865275]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("4_272bh")
+
+[node name="LogLabel" type="Label" parent="HBoxContainer/VBoxContainer2/ScrollContainer/Panel" unique_id=1661923444]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+theme = SubResource("Theme_1bvp3")
+text = "Welcome to Schkrabble!"
+label_settings = ExtResource("5_5vw27")
+autowrap_mode = 2
+script = ExtResource("6_272bh")
+
+[node name="HSeparator" type="HSeparator" parent="HBoxContainer/VBoxContainer2" unique_id=809969974]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme = SubResource("Theme_272bh")
+
+[node name="scoreboardlabel" type="Label" parent="HBoxContainer/VBoxContainer2" unique_id=2006747062]
+layout_mode = 2
+text = "Scores:"
+label_settings = ExtResource("3_7mycd")
+
+[node name="scoreboard" type="GridContainer" parent="HBoxContainer/VBoxContainer2" unique_id=1919901837]
+layout_mode = 2
+columns = 6
+
+[node name="HSeparator2" type="HSeparator" parent="HBoxContainer/VBoxContainer2" unique_id=1021431735]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme = SubResource("Theme_272bh")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer2" unique_id=664889349]
+layout_mode = 2
+
+[node name="SaveLogButton" type="Button" parent="HBoxContainer/VBoxContainer2/HBoxContainer" unique_id=262447915]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 28
+text = "Save Log"
+
+[node name="startPanel" type="PanelContainer" parent="." unique_id=706460823]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 25.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_h2yge")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="startPanel" unique_id=1859020756]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="startPanel/VBoxContainer" unique_id=471031383]
+layout_mode = 2
+text = "Welcome to Schkrabble"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="startPanel/VBoxContainer" unique_id=286433293]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="startPanel/VBoxContainer/HBoxContainer" unique_id=1786661514]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Player Count"
+
+[node name="playersnumber" type="SpinBox" parent="startPanel/VBoxContainer/HBoxContainer" unique_id=1035391157]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 9
+size_flags_stretch_ratio = 0.0
+min_value = 1.0
+max_value = 6.0
+value = 2.0
+rounded = true
+alignment = 1
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="startPanel/VBoxContainer" unique_id=1837289586]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="startPanel/VBoxContainer/HBoxContainer3" unique_id=76451501]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Check Words"
+
+[node name="Checkbox1" type="CheckBox" parent="startPanel/VBoxContainer/HBoxContainer3" unique_id=36973245]
+custom_minimum_size = Vector2(43, 43)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+button_pressed = true
+text = "In Log"
+alignment = 1
+icon_alignment = 1
+
+[node name="Checkbox2" type="CheckBox" parent="startPanel/VBoxContainer/HBoxContainer3" unique_id=487932123]
+custom_minimum_size = Vector2(43, 43)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+button_pressed = true
+text = " During Turn"
+alignment = 1
+icon_alignment = 1
+
+[node name="DontRequireDictionayCheckbox" type="CheckBox" parent="startPanel/VBoxContainer" unique_id=1310364955]
+custom_minimum_size = Vector2(43, 43)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+text = "Allow playing invalid words"
+alignment = 1
+icon_alignment = 1
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="startPanel/VBoxContainer" unique_id=266718194]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="startPanel/VBoxContainer/HBoxContainer4" unique_id=1827988389]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.5
+text = "Board"
+
+[node name="boardSelector" type="OptionButton" parent="startPanel/VBoxContainer/HBoxContainer4" unique_id=151321729]
+custom_minimum_size = Vector2(0, 43)
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 2
+
+[node name="StartButton" type="Button" parent="startPanel/VBoxContainer" unique_id=460775799]
+layout_mode = 2
+text = "start
+"
+
+[node name="PlayerNameDialogue" type="PanelContainer" parent="." unique_id=1195564347]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_h2yge")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PlayerNameDialogue" unique_id=361943182]
+layout_mode = 2
+
+[node name="DialogueTitle" type="Label" parent="PlayerNameDialogue/VBoxContainer" unique_id=1783714829]
+layout_mode = 2
+text = "Enter a name for Player 1"
+
+[node name="PlayerNameLineEdit" type="LineEdit" parent="PlayerNameDialogue/VBoxContainer" unique_id=353494009]
+layout_mode = 2
+
+[node name="PlayerNameSubmitButton" type="Button" parent="PlayerNameDialogue/VBoxContainer" unique_id=1633828647]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Submit
+"
+
+[node name="Label" type="Label" parent="." unique_id=16067789]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_right = 113.0
+grow_vertical = 0
+text = "Schkrabble 0.1"
+
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/HBoxContainer/Shuffle button" to="HBoxContainer/VBoxContainer/hands/hand" method="_on_shuffle_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/HBoxContainer/clear button" to="HBoxContainer/VBoxContainer/gameBoard" method="clear_plays"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/HBoxContainer/Submit button" to="HBoxContainer/VBoxContainer/gameBoard" method="submit_turn"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer2/HBoxContainer/SaveLogButton" to="HBoxContainer/VBoxContainer2/ScrollContainer/Panel/LogLabel" method="save_log_to_file"]

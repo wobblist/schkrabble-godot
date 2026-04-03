@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="bonus_square" format=3 uid="uid://dkewus251tatj"]
+
+[ext_resource type="Script" uid="uid://b2ubyja0sm8ut" path="res://bonus_type_resource.gd" id="1_u1q8q"]
+
+[resource]
+script = ExtResource("1_u1q8q")
+name = "Double Letter"
+digraph = "2L"
+color = Color(0.54901963, 0.81960785, 0.9137255, 1)
+multiplier = 2
+location = Vector2i(3, 0)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"

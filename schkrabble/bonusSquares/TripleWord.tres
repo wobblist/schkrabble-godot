@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="bonus_square" format=3 uid="uid://i202v73ayxc7"]
+
+[ext_resource type="Script" uid="uid://b2ubyja0sm8ut" path="res://bonus_type_resource.gd" id="1_gds2o"]
+
+[resource]
+script = ExtResource("1_gds2o")
+name = "Triple Word"
+digraph = "3W"
+color = Color(0.9490196, 0.16078432, 0.22745098, 1)
+type = 2
+multiplier = 3
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"

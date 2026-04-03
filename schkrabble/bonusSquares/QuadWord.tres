@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="bonus_square" format=3 uid="uid://dk3245wu5nh2a"]
+
+[ext_resource type="Script" uid="uid://b2ubyja0sm8ut" path="res://bonus_type_resource.gd" id="1_chrye"]
+
+[resource]
+script = ExtResource("1_chrye")
+name = "Quadruple Word"
+digraph = "4W"
+color = Color(0.9313167, 0.38950002, 0.95, 1)
+log_note = "Quadruple Word Score!"
+type = 2
+multiplier = 4
+location = Vector2i(0, 4)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"

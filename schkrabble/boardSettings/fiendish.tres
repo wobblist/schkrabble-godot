@@ -1,0 +1,59 @@
+[gd_resource type="Resource" script_class="board_settings" format=3 uid="uid://rp37bbqxj0dx"]
+
+[ext_resource type="Script" uid="uid://b2ubyja0sm8ut" path="res://bonus_type_resource.gd" id="1_mo7v4"]
+[ext_resource type="Resource" uid="uid://dea8ip0cyfhqp" path="res://bonusSquares/startTile.tres" id="2_q50k0"]
+[ext_resource type="Resource" uid="uid://dk3245wu5nh2a" path="res://bonusSquares/QuadWord.tres" id="3_4ragj"]
+[ext_resource type="Script" uid="uid://by4fv32jdy71r" path="res://board_settings_resource.gd" id="4_mqimi"]
+
+[sub_resource type="Resource" id="Resource_cyku2"]
+script = ExtResource("1_mo7v4")
+name = "Double Letter"
+digraph = "2L"
+color = Color(0.54901963, 0.81960785, 0.9137255, 1)
+log_note = "Double Letter"
+multiplier = 2
+location = Vector2i(3, 3)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_03jyo"]
+script = ExtResource("1_mo7v4")
+name = "Double Word"
+digraph = "DW"
+color = Color(0.98039216, 0.7411765, 0.77254903, 1)
+log_note = "Double Word"
+type = 2
+multiplier = 2
+location = Vector2i(2, 2)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_cc65p"]
+script = ExtResource("1_mo7v4")
+name = "Double Word"
+digraph = "DW"
+color = Color(0.98039216, 0.7411765, 0.77254903, 1)
+log_note = "Double Word"
+type = 2
+multiplier = 2
+location = Vector2i(1, 1)
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[sub_resource type="Resource" id="Resource_52f6j"]
+script = ExtResource("1_mo7v4")
+name = "Triple Word"
+digraph = "3W"
+color = Color(0.9490196, 0.16078432, 0.22745098, 1)
+log_note = "Triple Word Score!"
+type = 2
+multiplier = 3
+symmetry = true
+metadata/_custom_type_script = "uid://b2ubyja0sm8ut"
+
+[resource]
+script = ExtResource("4_mqimi")
+name = "fiendish 9x9"
+boardShape = Vector2i(9, 9)
+bonusSquares = Array[ExtResource("1_mo7v4")]([ExtResource("2_q50k0"), SubResource("Resource_cyku2"), SubResource("Resource_03jyo"), SubResource("Resource_cc65p"), SubResource("Resource_52f6j"), ExtResource("3_4ragj")])
+metadata/_custom_type_script = "uid://by4fv32jdy71r"

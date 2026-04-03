@@ -1,0 +1,6 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://cdjw17kj1chxr"]
+
+[resource]
+line_spacing = 2.0
+paragraph_spacing = 12.0
+font_size = 20
